@@ -1,6 +1,6 @@
 [
   {
-    "id": "RES-LIVE-1796845033",
+    "id": "RES-LIVE-1796903817",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Threats & Security Risks",
     "severity": "Critical",
@@ -10,9 +10,9 @@
     "sourceType": "Bing News",
     "title": "6 Financial Lessons From MrBeast On Building A Unicorn",
     "snippet": "MrBeast did not start with the formula for building a $5 billion business. He developed the skills to discover it. Here are six Finance-Smart lessons.",
-    "detectedAt": "2 days ago",
+    "detectedAt": "3 days ago",
     "detectedAtEpoch": 1796634000000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2ffinance.yahoo.com%2fsmall-business%2farticles%2f6-financial-lessons-mrbeast-building-170020026.html&c=7787433318112466099&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2ffinance.yahoo.com%2fsmall-business%2farticles%2f6-financial-lessons-mrbeast-building-170020026.html&c=7787433318112466099&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -22,7 +22,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845049",
+    "id": "RES-LIVE-1796903830",
     "keywordMatched": "Beast Industries",
     "category": "Threats & Security Risks",
     "severity": "Critical",
@@ -34,7 +34,7 @@
     "snippet": "MrBeast did not start with the formula for building a $5 billion business. He developed the skills to discover it. Here are six Finance-Smart lessons.",
     "detectedAt": "2 days ago",
     "detectedAtEpoch": 1796647320000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2fwww.forbes.com%2fsites%2fdileeprao%2f2026%2f12%2f07%2fmrbeast-6-finance-smart-lessons-for-building-a-unicorn%2f&c=11973924998652880157&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2fwww.forbes.com%2fsites%2fdileeprao%2f2026%2f12%2f07%2fmrbeast-6-finance-smart-lessons-for-building-a-unicorn%2f&c=11973924998652880157&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -44,7 +44,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845057",
+    "id": "RES-LIVE-1796903838",
     "keywordMatched": "Beast Industries",
     "category": "Threats & Security Risks",
     "severity": "Critical",
@@ -54,9 +54,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast tries to cut down on his massive spending without killing the magic",
     "snippet": "You're currently following this author! Click to unsubscribe from email alerts. MrBeast won the battle for attention. His next challenge: turning a profit. The 27-year-old became the world's top ...",
-    "detectedAt": "469 days ago",
+    "detectedAt": "470 days ago",
     "detectedAtEpoch": 1756277160000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addf599647d4bfd8ff932dabf6f0&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-beast-industries-business-profit-strategy-2025-8&c=16576393673394247213&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374f9e44d45be1e69fa80561edb&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-beast-industries-business-profit-strategy-2025-8&c=16576393673394247213&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -66,29 +66,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845093",
-    "keywordMatched": "MrBeast Productions",
-    "category": "Threats & Security Risks",
-    "severity": "Critical",
-    "riskScore": 92,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "6 Financial Lessons From MrBeast On Building A Unicorn",
-    "snippet": "MrBeast did not start with the formula for building a $5 billion business. He developed the skills to discover it. Here are six Finance-Smart lessons.",
-    "detectedAt": "2 days ago",
-    "detectedAtEpoch": 1796647320000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fwww.forbes.com%2fsites%2fdileeprao%2f2026%2f12%2f07%2fmrbeast-6-finance-smart-lessons-for-building-a-unicorn%2f&c=11973924998652880157&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845025",
+    "id": "RES-LIVE-1796903806",
     "keywordMatched": "MrBeast",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -98,9 +76,9 @@
     "sourceType": "Bing News",
     "title": "A former MrBeast employee has settled her wrongful termination case against the YouTuber's company",
     "snippet": "MrBeast's company and a former employee reached a settlement after she brought a lawsuit alleging she was demoted and fired for filing a complaint and taking maternity leave.",
-    "detectedAt": "8 days ago",
+    "detectedAt": "9 days ago",
     "detectedAtEpoch": 1796117880000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.businessinsider.com%2fformer-mrbeast-employee-settles-retaliation-case-against-youtuber-2026-12&c=2985626497997527268&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.businessinsider.com%2fformer-mrbeast-employee-settles-retaliation-case-against-youtuber-2026-12&c=2985626497997527268&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -110,7 +88,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845026",
+    "id": "RES-LIVE-1796903807",
+    "keywordMatched": "MrBeast",
+    "category": "Operational & Financial Intel",
+    "severity": "High",
+    "riskScore": 74,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "YouTuber MrBeast, Amazon sued over \u2018hostile work environment\u2019 on \u2018Beast Games\u2019",
+    "snippet": "Contestants on MrBeast\u2019s upcoming competition series have sued the popular YouTube star\u2019s production company and Amazon for sexual harassment, failure to pay minimum wages and negligent infliction of ...",
+    "detectedAt": "813 days ago",
+    "detectedAtEpoch": 1726656300000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.latimes.com%2fentertainment-arts%2fbusiness%2fstory%2f2024-09-18%2fmrbeast-lawsuit-beast-games-amazon&c=6163510870868741614&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903808",
     "keywordMatched": "MrBeast",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -122,7 +122,7 @@
     "snippet": "YouTube star Jimmy Donaldson, known to his 172 million subscribers as MrBeast, filed a lawsuit on Monday against his food delivery service partner, Virtual Dining Concepts, claiming the company ...",
     "detectedAt": "1227 days ago",
     "detectedAtEpoch": 1690822140000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.nbcnews.com%2fbusiness%2fmrbeast-lawsuit-mrbeast-burger-virtual-dining-concepts-rcna97396&c=1408956084398137931&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.nbcnews.com%2fbusiness%2fmrbeast-lawsuit-mrbeast-burger-virtual-dining-concepts-rcna97396&c=1408956084398137931&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -132,51 +132,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845027",
-    "keywordMatched": "MrBeast",
-    "category": "Impersonation & Brand Abuse",
-    "severity": "High",
-    "riskScore": 74,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast calls TikTok ad showing an AI version of him a 'scam'",
-    "snippet": "YouTube star MrBeast, whose real name is Jimmy Donaldson, is asking if social media platforms are prepared to deal with fake AI ads after a scam advertisement on TikTok featured a deepfake of him ...",
-    "detectedAt": "1163 days ago",
-    "detectedAtEpoch": 1696338060000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.nbcnews.com%2ftech%2fmrbeast-ai-tiktok-ad-deepfake-rcna118596&c=5958173875734904626&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845028",
-    "keywordMatched": "MrBeast",
-    "category": "Operational & Financial Intel",
-    "severity": "High",
-    "riskScore": 74,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "YouTuber MrBeast, Amazon sued over \u2018hostile work environment\u2019 on \u2018Beast Games\u2019",
-    "snippet": "Contestants on MrBeast\u2019s upcoming competition series have sued the popular YouTube star\u2019s production company and Amazon for sexual harassment, failure to pay minimum wages and negligent infliction of ...",
-    "detectedAt": "812 days ago",
-    "detectedAtEpoch": 1726656300000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.latimes.com%2fentertainment-arts%2fbusiness%2fstory%2f2024-09-18%2fmrbeast-lawsuit-beast-games-amazon&c=6163510870868741614&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845056",
+    "id": "RES-LIVE-1796903837",
     "keywordMatched": "Beast Industries",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -188,7 +144,7 @@
     "snippet": "The media company led by MrBeast, the YouTube megastar whose real name is Jimmy Donaldson, has been sued by a former employee, who alleges she was subjected to years of sexual harassment, gender bias ...",
     "detectedAt": "231 days ago",
     "detectedAtEpoch": 1776861960000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addf599647d4bfd8ff932dabf6f0&url=https%3a%2f%2fvariety.com%2f2026%2fdigital%2fnews%2fmrbeast-sued-former-employee-sexual-harassment-retaliation-1236728069%2f&c=3645467069119365314&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374f9e44d45be1e69fa80561edb&url=https%3a%2f%2fvariety.com%2f2026%2fdigital%2fnews%2fmrbeast-sued-former-employee-sexual-harassment-retaliation-1236728069%2f&c=3645467069119365314&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -198,7 +154,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845071",
+    "id": "RES-LIVE-1796903849",
     "keywordMatched": "Beast Games",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -208,9 +164,9 @@
     "sourceType": "Bing News",
     "title": "Willing to Die for MrBeast (and $5 Million)",
     "snippet": "The contestants in the internet star\u2019s \u201cBeast Games\u201d expected outlandish challenges and signed contracts that acknowledged risks of serious injury and death. Still, few were prepared for the ...",
-    "detectedAt": "859 days ago",
+    "detectedAt": "860 days ago",
     "detectedAtEpoch": 1722564180000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade24d6a4a7687aedda475db9e7f&url=https%3a%2f%2fwww.nytimes.com%2f2024%2f08%2f02%2fstyle%2fmrbeast-beast-games-competition-show.html&c=13929974219262689909&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93769e1a4ece88cad4e28e2fba5c&url=https%3a%2f%2fwww.nytimes.com%2f2024%2f08%2f02%2fstyle%2fmrbeast-beast-games-competition-show.html&c=13929974219262689909&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -220,7 +176,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845088",
+    "id": "RES-LIVE-1796903867",
     "keywordMatched": "MrBeast Burger",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -232,7 +188,7 @@
     "snippet": "YouTube star Jimmy Donaldson, known to his 172 million subscribers as MrBeast, filed a lawsuit on Monday against his food delivery service partner, Virtual Dining Concepts, claiming the company ...",
     "detectedAt": "1227 days ago",
     "detectedAtEpoch": 1690822140000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade7465c4a3bbe7e4b3917f9e0c2&url=https%3a%2f%2fwww.nbcnews.com%2fbusiness%2fmrbeast-lawsuit-mrbeast-burger-virtual-dining-concepts-rcna97396&c=1408956084398137931&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937ad44a4bab8b58c6241dd02a6c&url=https%3a%2f%2fwww.nbcnews.com%2fbusiness%2fmrbeast-lawsuit-mrbeast-burger-virtual-dining-concepts-rcna97396&c=1408956084398137931&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -242,7 +198,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845091",
+    "id": "RES-LIVE-1796903870",
     "keywordMatched": "MrBeast Productions",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -252,9 +208,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast\u2019s production company and Amazon are being sued for alleged harassment of contestants on his reality show",
     "snippet": "Five contestants competing on a MrBeast-hosted reality competition show have filed a proposed class-action lawsuit against the YouTube star\u2019s production company and Amazon, claiming they were denied ...",
-    "detectedAt": "812 days ago",
+    "detectedAt": "813 days ago",
     "detectedAtEpoch": 1726639560000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fwww.cnn.com%2f2024%2f09%2f18%2fbusiness%2fmrbeast-amazon-beast-games-mistreatment-claims&c=7131736141912444196&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.cnn.com%2f2024%2f09%2f18%2fbusiness%2fmrbeast-amazon-beast-games-mistreatment-claims&c=7131736141912444196&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -264,29 +220,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845092",
-    "keywordMatched": "MrBeast Productions",
-    "category": "Operational & Financial Intel",
-    "severity": "High",
-    "riskScore": 74,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Forensic review before dismissal: MrBeast\u2019s company agrees to settle; Nabors must allow device inspection",
-    "snippet": "MrBeast's company has settled its lawsuit against former development director Leroy Nabors over allegations of stealing thousands of confidential files and installing hidden office cameras. Under the ...",
-    "detectedAt": "18 days ago",
-    "detectedAtEpoch": 1795276920000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2fforensic-review-before-dismissal-mrbeast-s-company-agrees-to-settle-nabors-must-allow-device-inspection%2far-AA2hWpPp&c=18214490677813241960&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845094",
+    "id": "RES-LIVE-1796903873",
     "keywordMatched": "MrBeast Productions",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -298,7 +232,7 @@
     "snippet": "MrBeast (real name: Jimmy Donaldson) was recently hit with a proposed class-action lawsuit regarding his reality competition series. Multiple contestants are suing the YouTube creator\u2019s production ...",
     "detectedAt": "811 days ago",
     "detectedAtEpoch": 1726760880000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fmrbeast-lawsuit-allegations-5322081%2f&c=3917784711502427808&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fmrbeast-lawsuit-allegations-5322081%2f&c=3917784711502427808&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -308,7 +242,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845096",
+    "id": "RES-LIVE-1796903875",
     "keywordMatched": "MrBeast Productions",
     "category": "Operational & Financial Intel",
     "severity": "High",
@@ -320,7 +254,7 @@
     "snippet": "MrBeastYouTube and GameChanger 24/7, two production companies owned by YouTube star MrBeast, have been sued by a former employee, Lorrayne Mavromatis, who alleges having experienced sexual harassment, ...",
     "detectedAt": "231 days ago",
     "detectedAtEpoch": 1776871680000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fwww.rollingstone.com%2fculture%2fculture-news%2fmrbeast-production-companies-sued-sexual-harassment-1235552179%2f&c=642346138742746238&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.rollingstone.com%2fculture%2fculture-news%2fmrbeast-production-companies-sued-sexual-harassment-1235552179%2f&c=642346138742746238&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -330,7 +264,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845018",
+    "id": "RES-LIVE-1796903800",
     "keywordMatched": "MrBeast",
     "category": "Impersonation & Brand Abuse",
     "severity": "Medium",
@@ -340,9 +274,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast denies using AI in new gaming video after speculation",
     "snippet": "YouTube creator MrBeast, aka Jimmy Donaldson, shut down claims he used AI to fake reaction in a recent video.",
-    "detectedAt": "2 days ago",
+    "detectedAt": "3 days ago",
     "detectedAtEpoch": 1796641332000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fentertainment%2fgeneral%2fmrbeast-denies-using-ai-in-new-gaming-video-after-speculation%2far-AA2j31ja&c=11646477177342513467&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fentertainment%2fgeneral%2fmrbeast-denies-using-ai-in-new-gaming-video-after-speculation%2far-AA2j31ja&c=11646477177342513467&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -352,29 +286,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845020",
-    "keywordMatched": "MrBeast",
-    "category": "Negativity & Defamation",
-    "severity": "Medium",
-    "riskScore": 52,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast's Grand Theft Auto Challenge Is Sparking Backlash For Being Absurd And Cruel",
-    "snippet": "Selena Gomez, Martin Short and Steve Martin will be solving crime across the pond in London for Season 6 of Only Murders in the Building. And if viewers found the cast stacked in previous seasons, ...",
-    "detectedAt": "1 day ago",
-    "detectedAtEpoch": 1796737920000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2farticles%2fmrbeasts-grand-theft-auto-challenge-215334942.html&c=8117393749006355435&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845021",
+    "id": "RES-LIVE-1796903802",
     "keywordMatched": "MrBeast",
     "category": "Negativity & Defamation",
     "severity": "Medium",
@@ -384,9 +296,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast \u2018Captivity\u2019 Drama Explained as Contestant Defends YouTube Star",
     "snippet": "MrBeast faces backlash over claims his YouTube challenges amount to captivity, as a former contestant defends the star and insists participants can leave.",
-    "detectedAt": "19 hours ago",
+    "detectedAt": "1 day ago",
     "detectedAtEpoch": 1796775540000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.newsweek.com%2fmrbeast-captivity-drama-explained-contestant-defends-youtube-star-12806962&c=17212276968639399942&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.newsweek.com%2fmrbeast-captivity-drama-explained-contestant-defends-youtube-star-12806962&c=17212276968639399942&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -396,29 +308,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845034",
-    "keywordMatched": "Jimmy Donaldson",
-    "category": "Impersonation & Brand Abuse",
-    "severity": "Medium",
-    "riskScore": 52,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast denies using AI in new gaming video after speculation",
-    "snippet": "YouTube creator MrBeast, aka Jimmy Donaldson, shut down claims he used AI to fake reaction in a recent video.",
-    "detectedAt": "2 days ago",
-    "detectedAtEpoch": 1796641332000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fartificial-intelligence%2fmrbeast-denies-using-ai-in-new-gaming-video-after-speculation%2far-AA2j31ja&c=17104200613857927129&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845067",
+    "id": "RES-LIVE-1796903848",
     "keywordMatched": "Beast Games",
     "category": "Operational & Financial Intel",
     "severity": "Medium",
@@ -430,7 +320,7 @@
     "snippet": "Following the highly-anticipated release of \"Beast Games,\" a consumer advocate is expressing concern about the show's partnership with a financial tech company. The first two episodes of \"Beast Games, ...",
     "detectedAt": "719 days ago",
     "detectedAtEpoch": 1734710280000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade24d6a4a7687aedda475db9e7f&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fentertainment%2ftv%2f2024%2f12%2f20%2fbeast-games-mrbeast-moneylion%2f77104803007%2f&c=16545066571426537236&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93769e1a4ece88cad4e28e2fba5c&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fentertainment%2ftv%2f2024%2f12%2f20%2fbeast-games-mrbeast-moneylion%2f77104803007%2f&c=16545066571426537236&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -440,7 +330,95 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845013",
+    "id": "RES-LIVE-1796903790",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Yahoo",
+    "sourceType": "Google News",
+    "title": "MrBeast\u2019s YouTube Challenges Have Added Up to More Than 23 Years of Contestant Captivity, New Analysis Finds - Yahoo",
+    "snippet": "MrBeast\u2019s YouTube Challenges Have Added Up to More Than 23 Years of Contestant Captivity, New Analysis Finds&nbsp;&nbsp;Yahoo",
+    "detectedAt": "4 hours ago",
+    "detectedAtEpoch": 1796886000000,
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcmRQOGczdm4tOEY1NmsxQWZMY2ROTlcwWE9vcWd3S3FmbnJYWUM0TzFTa2tYQmlTQ0dEN0RiYmZEaEVWU0luVTB2NGxOTGQ3Ti03Nm1QcWJySG13TEl5U19lcF9CXzBnV29pVzhqRjJYdF9MRXFVb0hEbFF1OGZNd1BlVndyci1SM0FicmxJdWVXYWRJSU15LVhram5NWUx4c3c?oc=5",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903791",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "NDTV",
+    "sourceType": "Google News",
+    "title": "Mr Beast Held 4.7 People Captive Per Day For Viral Challenges, Claims Podcaster - NDTV",
+    "snippet": "Mr Beast Held 4.7 People Captive Per Day For Viral Challenges, Claims Podcaster&nbsp;&nbsp;NDTV",
+    "detectedAt": "1 day ago",
+    "detectedAtEpoch": 1796795464000,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUV5OFc5SlZwYUhDTnMyVklFY25PSVZwSGo5TUJLd05SaHBGcEpqeU9hRW05Wk1CUUpBRDMxQkVjZUU3VEcwdVZIdzRBaHItRlF2cFBzOE8wY09tQlplTUpEeVZWQzRCTlhXanczdGt4Tk4tNzZrclUydjRRdUo3R0R4X1JqQ2JQbVBSMXlQcWdJcm02TUdlcDJ6TzRJSTZlQlhfbVhONUYyNlNRcHE5MVRJajRmRk3SAb8BQVVfeXFMTjRXTjJSQ2tyeVRXZnhzVWFMVUhiVHg0bTByS0hYd0w2THRhRTI5Rk5BaU5wNkh2d000TUFlbnJQQ2JTN0xsNEFMclE1UmlLRWlYMXV3dHlTX0ZPYVFoVjZyc2k2SVhPLWwtU1BWYnhSS0NINjFVVTZ0ZGE1U0RFdXpPXzR4aGdvbGp6SVJJYjhSWnliMGVTX3BTQUNjMmpyRE9FemFiN1BRLU9tbHBhTjdrMFU4Y0RydXBNTVVvcU0?oc=5",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903792",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Barstool Sports",
+    "sourceType": "Google News",
+    "title": "People Are Mad at Mr. Beast After Learning He Keeps an Average of \"4.7 People in Captivity\" Every Day - Barstool Sports",
+    "snippet": "People Are Mad at Mr. Beast After Learning He Keeps an Average of \"4.7 People in Captivity\" Every Day&nbsp;&nbsp;Barstool Sports",
+    "detectedAt": "11 hours ago",
+    "detectedAtEpoch": 1796862852000,
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORThsX3hTcUhnaU9PdXlQUEpxRXNNMVVCWlV0Z0NXYjFpRDd3WURVMU9SSDFXTkxSTElGTmQ5a2p3eWowWW1hQm5sLWJSM1lwcVZhUUxWNUFYb1pDcFhOdWdfNER2NUNjdE1wcW1kY0hZVjQ4R3ZYdS0tbko0SXU2Rk1HWmgwRUJUaFpnRlJWRHRSM0FZRUJmWmljMEV5Rkh5WEpYQl9TRUNIWi13VHktV3YzNXk0N0l0N1BwVA?oc=5",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903793",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "A Creator Tracked How Often MrBeast Holds People in Captivity\u2014It\u2019s a Lot",
+    "snippet": "New analysis of YouTube star Jimmy Donaldson\u2019s competition videos reveals he\u2019s had an average of 4.7 people confined per day for the past five years.",
+    "detectedAt": "2 days ago",
+    "detectedAtEpoch": 1796674020000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.wired.com%2fstory%2fa-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot%2f&c=2154597168898354022&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903794",
     "keywordMatched": "MrBeast",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -450,9 +428,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast \u201ccaptivity\u201d drama explained as contestant defends YouTube star",
     "snippet": "A former contestant of one of MrBeast's captivity challenges has backed the YouTuber amid analysis of the format.",
-    "detectedAt": "19 hours ago",
+    "detectedAt": "1 day ago",
     "detectedAtEpoch": 1796775593000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmrbeast-captivity-drama-explained-as-contestant-defends-youtube-star%2far-AA2jbiYe&c=14583749291405044124&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmrbeast-captivity-drama-explained-as-contestant-defends-youtube-star%2far-AA2jbiYe&c=14583749291405044124&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -462,7 +440,51 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845014",
+    "id": "RES-LIVE-1796903795",
+    "keywordMatched": "MrBeast",
+    "category": "Operational & Financial Intel",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast defies 1,500 years of history: he turns Rome's Colosseum into the setting for his most ambitious competition",
+    "snippet": "The content creator will bring the third season of \"Beast Games\" to the iconic Italian monument ...",
+    "detectedAt": "8 hours ago",
+    "detectedAtEpoch": 1796873940000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.marca.com%2fen%2flifestyle%2fworld-news%2f2026%2f12%2f10%2fmrbeast-defies-1-500-years-of-history-he-turns-rome-s-colosseum-into-the-setting-for-his-most-ambitious-competition.html&c=5607942971320830364&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903796",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Bihar's mall car contest, MrBeast and the world's most bizarre competitions",
+    "snippet": "Bihar's viral car challenge is just the tip of the iceberg. Around the world, people are putting some rather unusual talents to the test, and the rewards are no joke.",
+    "detectedAt": "8 hours ago",
+    "detectedAtEpoch": 1796873464000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fgeneral%2fbihar-s-mall-car-contest-mrbeast-and-the-world-s-most-bizarre-competitions%2far-AA2jghM3&c=3955692393057924749&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903797",
     "keywordMatched": "MrBeast",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -472,9 +494,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast has kept an average of 4.7 people \u2018in captivity\u2019 every day since 2022, per analysis",
     "snippet": "A YouTuber has worked out how many people MrBeast has \u201cin captivity\u201d on an average day, and the answer is 4.7.",
-    "detectedAt": "17 hours ago",
+    "detectedAt": "1 day ago",
     "detectedAtEpoch": 1796783220000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fthetab.com%2frealityshrine%2f2026%2f12%2f09%2fmrbeast-has-kept-an-average-of-4-7-people-in-captivity-every-day-since-2022-per-analysis%2f&c=17250139624965398985&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fthetab.com%2frealityshrine%2f2026%2f12%2f09%2fmrbeast-has-kept-an-average-of-4-7-people-in-captivity-every-day-since-2022-per-analysis%2f&c=17250139624965398985&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -484,7 +506,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845015",
+    "id": "RES-LIVE-1796903798",
     "keywordMatched": "MrBeast",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -494,9 +516,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast responds to report claiming he holds 4.7 people in \u201ccaptivity\u201d every day",
     "snippet": "MrBeast has responded to a report analyzing how much time contestants spend in confinement during his YouTube challenges.",
-    "detectedAt": "20 hours ago",
+    "detectedAt": "1 day ago",
     "detectedAtEpoch": 1796772540000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.dexerto.com%2fyoutube%2fmrbeast-responds-to-report-claiming-he-holds-4-7-people-in-captivity-every-day-3435297%2f&c=8399771360738972115&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.dexerto.com%2fyoutube%2fmrbeast-responds-to-report-claiming-he-holds-4-7-people-in-captivity-every-day-3435297%2f&c=8399771360738972115&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -506,7 +528,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845016",
+    "id": "RES-LIVE-1796903799",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast\u2019s YouTube Challenges Have Added Up to More Than 23 Years of Contestant Captivity, New Analysis Finds",
+    "snippet": "A YouTuber who analyzed MrBeast\u2019s challenges calculated 8,450 \u201ccaptivity days,\u201d equivalent to more than 23 years when each person\u2019s time is added together. Cameron, a New Zealand creator who ...",
+    "detectedAt": "12 hours ago",
+    "detectedAtEpoch": 1796857200000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936e74bb40f4919c72dd77b3f198&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2ftv%2farticles%2fmrbeast-youtube-challenges-added-more-070018755.html&c=5346197853641310404&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903801",
     "keywordMatched": "MrBeast",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -516,9 +560,9 @@
     "sourceType": "Bing News",
     "title": "A Creator Tracked How Often MrBeast Holds People in Captivity\u2014It\u2019s a Lot",
     "snippet": "New analysis of YouTube star Jimmy Donaldson\u2019s competition videos reveals he\u2019s had an average of 4.7 people confined per day for the past five years.",
-    "detectedAt": "1 day ago",
+    "detectedAt": "2 days ago",
     "detectedAtEpoch": 1796674020000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.wired.com%2fstory%2fa-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot%2f&c=2154597168898354022&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.wired.com%2fstory%2fa-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot%2f&c=2154597168898354022&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -528,73 +572,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845017",
-    "keywordMatched": "MrBeast",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast holds 4.7 people captive per day via his popular YouTube videos, new analysis shows",
-    "snippet": "The content creator MLYP found that MrBeast has racked up a total of 8,450 days of contestant captivity days, translating to over 23 years since 2022.",
-    "detectedAt": "1 day ago",
-    "detectedAtEpoch": 1796744714000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fgeneral%2fmrbeast-holds-4-7-people-captive-per-day-via-his-popular-youtube-videos-new-analysis-shows%2far-AA2j9j07&c=8950290186979252070&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845019",
-    "keywordMatched": "MrBeast",
-    "category": "Operational & Financial Intel",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast confronted a younger version of himself as he testified in court about the implosion of his burger business",
-    "snippet": "MrBeast, a.k.a. Jimmy Donaldson, got a grilling as the YouTuber finally had his day in court over his embattled burger business.",
-    "detectedAt": "7 days ago",
-    "detectedAtEpoch": 1796223420000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add4a6594cb99af762eae15a2c20&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845022",
-    "keywordMatched": "MrBeast",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "A Creator Tracked How Often MrBeast Holds People in Captivity\u2014It\u2019s a Lot",
-    "snippet": "New analysis of YouTube star Jimmy Donaldson\u2019s competition videos reveals he\u2019s had an average of 4.7 people confined per day for the past five years.",
-    "detectedAt": "1 day ago",
-    "detectedAtEpoch": 1796674020000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.wired.com%2fstory%2fa-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot%2f&c=2154597168898354022&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845023",
+    "id": "RES-LIVE-1796903803",
     "keywordMatched": "MrBeast",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -606,7 +584,7 @@
     "snippet": "MrBeast\u2019s hunger to dominate the fast food market and become a multibillion-dollar food \u201cgod\u201d led him to sabotage his own hamburger joint with an ill-conceived legal attempt to get ...",
     "detectedAt": "5 days ago",
     "detectedAtEpoch": 1796389680000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fmrbeast-grilled-witness-stand-over-210830217.html&c=15839198053961333524&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fmrbeast-grilled-witness-stand-over-210830217.html&c=15839198053961333524&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -616,7 +594,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845024",
+    "id": "RES-LIVE-1796903804",
     "keywordMatched": "MrBeast",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -628,7 +606,7 @@
     "snippet": "MrBeast, a.k.a. Jimmy Donaldson, got a grilling as the YouTuber finally had his day in court over his embattled burger business.",
     "detectedAt": "7 days ago",
     "detectedAtEpoch": 1796223420000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19add90659446eb7b719caa6c09b50&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -638,19 +616,85 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845029",
+    "id": "RES-LIVE-1796903805",
+    "keywordMatched": "MrBeast",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast averaged 4.7 people in captivity daily over 5 yrs: Analysis",
+    "snippet": "A recent analysis drew attention to the extreme challenges and confinement-based formats often featured in MrBeast's videos, as social media users debate the nature of such content.",
+    "detectedAt": "12 hours ago",
+    "detectedAtEpoch": 1796857800000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a936f83c3464eb49c4f209d703877&url=https%3a%2f%2findianexpress.com%2farticle%2ftrending%2ftrending-globally%2fmrbeast-averaged-4-7-people-in-captivity-daily-over-5-yrs-analysis-10998608%2f&c=15535458976897648166&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903809",
+    "keywordMatched": "Jimmy Donaldson",
+    "category": "Operational & Financial Intel",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "MARCA",
+    "sourceType": "Google News",
+    "title": "MrBeast defies 1,500 years of history: he turns Rome's Colosseum into the setting for his most ambitious competition - MARCA",
+    "snippet": "MrBeast defies 1,500 years of history: he turns Rome's Colosseum into the setting for his most ambitious competition&nbsp;&nbsp;MARCA",
+    "detectedAt": "Just now",
+    "detectedAtEpoch": 1796902755000,
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTXEtYnJxV3VDc005cUJ6QVg5aHhjRTl3a2hHTGpQcGtKYzlueFJkU2gwdUlkOEFqQ2pfTmZjd3JaQXhUZ1YwYjlaelROQUtLVlh0S0RLYVgwakE1dXhEOW1RYW1JcE9WYlRTaE9NcHVLb2FRNWdsMGJZWmxGVWFpUXNTUVFNdllKb1VHRTNDVHlKalp5TUk1eFVHN3RtNmtGWGx3SkFTNWJLZVVMNU9XazJGc0tCWTh1UWhRVDd5a3FIQ0h2MVM0SUxrT2hjZmVaS2FDN0hFU3pfOHR6dmVJNjZnZEJtWkFJcHFRNWMycWVMeVVXWTZxWGdkdi1UeGRhRHhNLWgwQVQ?oc=5",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903810",
+    "keywordMatched": "Jimmy Donaldson",
+    "category": "Operational & Financial Intel",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Facebook",
+    "sourceType": "Google News",
+    "title": "BEAST GAMES AT THE ROMAN COLOSSEUM \ud83d\ude31\n\nAmerican YouTuber and billionaire MrBeast is bringing his high-stakes competition series to one of the world\u2019s most historic landmarks as the ",
+    "snippet": "BEAST GAMES AT THE ROMAN COLOSSEUM \ud83d\ude31\n\nAmerican YouTuber and billionaire MrBeast is bringing his high-stakes competition series to one of the world\u2019s most historic landmarks as the third season of Beast Games, titled \u201cWorld Champions,\u201d is set to take place at the Roman Colosseum i",
+    "detectedAt": "1 hour ago",
+    "detectedAtEpoch": 1796900025000,
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ3EwTzUzYnVGbDBGRVVud1RuX1ZVMDh4aW9FVTFMdDF1WG1NWWhJTWpfX1IzbGxIZDdPU1RFYk5EMzR6aWNNYnpVWm9YWnJEUnVyMmF2YW03WHpKeEpEYWY1ejF6U19ESlhDZWFxeUZBWndrcjRvaHhsN0ZhWDV5cHFCby02dF91WjdVaWFtZUo2cGNLVy1RdDhMcFNUU094Um16di16UTczY1A5REx2b01CaFBEclZseU9XVUt5Tm03MG5RSHppSU5ZNnVZaE9udE1vYjF5aDJRb0QzUXc?oc=5",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903811",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
-    "source": "A.V. Club",
+    "source": "Vulture",
     "sourceType": "Google News",
-    "title": "Great Job, Internet!: MrBeast might be YouTube's most prolific captor - A.V. Club",
-    "snippet": "Great Job, Internet!: MrBeast might be YouTube's most prolific captor&nbsp;&nbsp;A.V. Club",
-    "detectedAt": "6 hours ago",
-    "detectedAtEpoch": 1796821200000,
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWYjRxQkprRm1yWWJGTDNmdHcwbngxZU1Yc251b253RmJnOTNGWXZfV19kTC1jazh5SlQ1ZTZJcHhPblQwMERhRGUydUpRdnNtQllEVDBHNWZ0Wkd3T3B0b25pVlBrSTlaYmw4X0VxbDFldDVlcWc?oc=5",
+    "title": "Beast Games Makes the Roman Colosseum its Next Arena - Vulture",
+    "snippet": "Beast Games Makes the Roman Colosseum its Next Arena&nbsp;&nbsp;Vulture",
+    "detectedAt": "7 hours ago",
+    "detectedAtEpoch": 1796875505000,
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObnQ5MmFBMW9adlFBb2VVeTdLNzF0SUNOajRhTEh3ZGlHckI2SExBT1lhTG1UUENUQS1tTmxncl96Rkk0MnEtWVVLWHE4anFSYkxLdmY3QS1meDVvQzc2Zk9UM0Rtd0FleU5mdVhtRWw2SmpqNlZ6WWUtekp1RER6RGRtTTNoYkE?oc=5",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -660,19 +704,19 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845030",
+    "id": "RES-LIVE-1796903812",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
-    "source": "Newsweek",
+    "source": "Net Influencer",
     "sourceType": "Google News",
-    "title": "MrBeast \u2018Captivity\u2019 Drama Explained as Contestant Defends YouTube Star - Newsweek",
-    "snippet": "MrBeast \u2018Captivity\u2019 Drama Explained as Contestant Defends YouTube Star&nbsp;&nbsp;Newsweek",
-    "detectedAt": "11 hours ago",
-    "detectedAtEpoch": 1796804340000,
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmdpRV8yYWxySmVZcnFaQUltajFKV2F2R1hxRWwzQUViMFoxeUhHRmhicFRkYnZFd2tDMzFTMVFOTHU5NmNET3p1Y29SRnk2VHZYc1FNbUlXdExZNmtpcU5PZGo5dHhpQ2JsSFlPemRHUlpuV2xreTQ5RlZYSGljMmMxLXRqbmtJLWk5R3pIRzd4WEN3cjZ0NUdiYS1vQWY4?oc=5",
+    "title": "MrBeast\u2019s Vyro Moves Clipper Deposits, KYC and Payouts Onto Whop\u2019s Payments API - Net Influencer",
+    "snippet": "MrBeast\u2019s Vyro Moves Clipper Deposits, KYC and Payouts Onto Whop\u2019s Payments API&nbsp;&nbsp;Net Influencer",
+    "detectedAt": "9 hours ago",
+    "detectedAtEpoch": 1796868529000,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHZQR053LTNPSGJvZFBtd0F6bmNkeGdEYVFJNWN0Vi04M2dUS1EzZUQxOGpuenZCWTBlSWlZNklJcmowckRyY2phZHhSUkdTRUp3NDJtMnMwRjNCVFZZUlBHTnpNLVcyYlBLRjZtTmlKY1JPTzJsdTRUNHFjSzRrTFdINkhPOExjSk1US2hiUlozV0w2bFFaZGZtZE9Ja0JFZGtZMHNiUnZ2Smc?oc=5",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -682,7 +726,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845031",
+    "id": "RES-LIVE-1796903813",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -692,9 +736,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast \u201ccaptivity\u201d drama explained as contestant defends YouTube star",
     "snippet": "A former contestant of one of MrBeast's captivity challenges has backed the YouTuber amid analysis of the format.",
-    "detectedAt": "19 hours ago",
+    "detectedAt": "1 day ago",
     "detectedAtEpoch": 1796775593000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmrbeast-captivity-drama-explained-as-contestant-defends-youtube-star%2far-AA2jbiYe&c=14583749291405044124&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmrbeast-captivity-drama-explained-as-contestant-defends-youtube-star%2far-AA2jbiYe&c=14583749291405044124&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -704,7 +748,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845032",
+    "id": "RES-LIVE-1796903814",
+    "keywordMatched": "Jimmy Donaldson",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "After 1,500 years, Rome\u2019s Colosseum hosts games again. This time, MrBeast is in charge",
+    "snippet": "Titled Beast Games: World Champions, the third season will premiere on Prime Video on 16 December.",
+    "detectedAt": "9 hours ago",
+    "detectedAtEpoch": 1796867916000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fafter-1500-years-rome-s-colosseum-hosts-games-again-this-time-mrbeast-is-in-charge%2far-AA2jg9m9&c=3426703434290251108&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903815",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -716,7 +782,7 @@
     "snippet": "MrBeast\u2019s hunger to dominate the fast food market and become a multibillion-dollar food \u201cgod\u201d led him to sabotage his own hamburger joint with an ill-conceived legal attempt to ...",
     "detectedAt": "5 days ago",
     "detectedAtEpoch": 1796389680000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2fnypost.com%2f2026%2f12%2f04%2fus-news%2fmrbeast-grilled-on-witness-stand-over-his-ill-fated-attempt-to-become-food-god-with-failed-burger-joint%2f&c=5035333373139885196&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2fnypost.com%2f2026%2f12%2f04%2fus-news%2fmrbeast-grilled-on-witness-stand-over-his-ill-fated-attempt-to-become-food-god-with-failed-burger-joint%2f&c=5035333373139885196&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -726,7 +792,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845035",
+    "id": "RES-LIVE-1796903816",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -734,11 +800,11 @@
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "Food theory: MrBeast Burger is not what you think",
-    "snippet": "MatPat investigates MrBeast Burger's rapid launch and explains how Jimmy Donaldson used ghost kitchens and delivery apps to open 300 virtual locations on day one. He traces partnerships with existing ...",
-    "detectedAt": "10 hours ago",
-    "detectedAtEpoch": 1796807125000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2fwww.msn.com%2fen-us%2ffood-and-drink%2fgeneral%2ffood-theory-mrbeast-burger-is-not-what-you-think%2fvi-AA2jcSVq&c=10286271924517004480&mkt=en-us",
+    "title": "MrBeast Denies Using AI in New Gaming Video After Speculation",
+    "snippet": "YouTube star MrBeast is pushing back against accusations made on social media that he used artificial intelligence to fabricate a contestant\u2019s reaction in his latest gaming video.",
+    "detectedAt": "3 days ago",
+    "detectedAtEpoch": 1796641320000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2fwww.newsweek.com%2fmrbeast-denies-using-ai-in-new-gaming-video-after-speculation-12801256&c=10978216950481967829&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -748,7 +814,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845036",
+    "id": "RES-LIVE-1796903818",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -756,11 +822,11 @@
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "Despite his $2.6 billion net worth, MrBeast says he\u2019s having to borrow cash and doesn\u2019t even have enough money in his bank account to buy McDonald\u2019s",
-    "snippet": "Some successful entrepreneurs sitting atop billion-dollar businesses say they may look rich on paper, but take a peek into their bank accounts, and they're actually cash poor. Social media mogul Jimmy ...",
-    "detectedAt": "330 days ago",
-    "detectedAtEpoch": 1768291800000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fmrbeast-2-6-billion-net-161034120.html&c=9041701685591423391&mkt=en-us",
+    "title": "MrBeast averaged 4.7 people in captivity daily over 5 yrs: Analysis",
+    "snippet": "A recent analysis drew attention to the extreme challenges and confinement-based formats often featured in MrBeast's videos, as social media users debate the nature of such content.",
+    "detectedAt": "12 hours ago",
+    "detectedAtEpoch": 1796857800000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2findianexpress.com%2farticle%2ftrending%2ftrending-globally%2fmrbeast-averaged-4-7-people-in-captivity-daily-over-5-yrs-analysis-10998608%2f&c=15535458976897648166&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -770,7 +836,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845037",
+    "id": "RES-LIVE-1796903819",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -782,7 +848,7 @@
     "snippet": "MrBeast admitted he\u2019s borrowing money from his mom to pay for his upcoming wedding to Thea Booysen \u2014 despite being worth an estimated $1 billion. The YouTuber, whose real name is Jimmy Donaldson, ...",
     "detectedAt": "554 days ago",
     "detectedAtEpoch": 1748962380000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2fpagesix.com%2f2025%2f06%2f03%2fcelebrity-news%2fbillionaire-mrbeast-borrowing-money-from-his-mom-for-wedding%2f&c=5703526339825413542&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2fpagesix.com%2f2025%2f06%2f03%2fcelebrity-news%2fbillionaire-mrbeast-borrowing-money-from-his-mom-for-wedding%2f&c=5703526339825413542&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -792,7 +858,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845038",
+    "id": "RES-LIVE-1796903820",
     "keywordMatched": "Jimmy Donaldson",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -800,11 +866,11 @@
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "Jimmy Donaldson started YouTube at 13; years later the channel became the foundation of a $5 billion global business",
-    "snippet": "At just 13, Jimmy Donaldson was already uploading videos under the name \u201cMrBeast6000\u201d from Eastern North Carolina. What started with low-view uploads while he was still dealing with school eventually ...",
-    "detectedAt": "106 days ago",
-    "detectedAtEpoch": 1787653800000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addaa5d44edab5c240ff89d805ab&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2fjimmy-donaldson-started-youtube-at-13-years-later-the-channel-became-the-foundation-of-a-5-billion-global-business%2far-AA2aTQ59&c=12157663810855944875&mkt=en-us",
+    "title": "Despite his $2.6 billion net worth, MrBeast says he\u2019s having to borrow cash and doesn\u2019t even have enough money in his bank account to buy McDonald\u2019s",
+    "snippet": "Some successful entrepreneurs sitting atop billion-dollar businesses say they may look rich on paper, but take a peek into their bank accounts, and they're actually cash poor. Social media mogul Jimmy ...",
+    "detectedAt": "331 days ago",
+    "detectedAtEpoch": 1768291800000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9370afe14c738919acfab2f89abc&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fmrbeast-2-6-billion-net-161034120.html&c=9041701685591423391&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -814,19 +880,19 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845039",
-    "keywordMatched": "Jimmy Donaldson",
-    "category": "Operational & Financial Intel",
+    "id": "RES-LIVE-1796903821",
+    "keywordMatched": "Feastables",
+    "category": "Negativity & Defamation",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "MrBeast confronted a younger version of himself as he testified in court about the implosion of his burger business",
-    "snippet": "MrBeast, a.k.a. Jimmy Donaldson, got a grilling as the YouTuber finally had his day in court over his embattled burger business.",
-    "detectedAt": "7 days ago",
-    "detectedAtEpoch": 1796223420000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addb808a48e79dcd8fef06bd0364&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
+    "title": "MrBeast's Feastables vs. Hershey's milk chocolate: Taste, price and s'mores test",
+    "snippet": "We compare MrBeast\u2019s Feastables Milk Chocolate with Hershey\u2019s Milk Chocolate in a friendly review. The video examines price, blind taste-test results, and performance in a classic s\u2019mores test to ...",
+    "detectedAt": "19 hours ago",
+    "detectedAtEpoch": 1796832601000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fmrbeasts-feastables-vs-hersheys-milk-chocolate-taste-price-and-smores-test%2fvi-AA26Dt8O&c=569225323448186987&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -836,7 +902,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845040",
+    "id": "RES-LIVE-1796903822",
+    "keywordMatched": "Feastables",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Wagyu tomahawk with mole made from Mr. Beast's Feastables",
+    "snippet": "Max seasons a Grand Western Wagyu tomahawk with salt, pepper and two ounces of Mr. Beast's Feastables chocolate, then grills the steak. He also makes a chocolate mole from chilies, nuts and other ...",
+    "detectedAt": "8 hours ago",
+    "detectedAtEpoch": 1796872356000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2fwww.msn.com%2fen-us%2ffood-and-drink%2frecipes%2fwagyu-tomahawk-with-mole-made-from-mr-beast-s-feastables%2fvi-AA2jgDTP&c=16391146291272564367&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903823",
     "keywordMatched": "Feastables",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -846,9 +934,9 @@
     "sourceType": "Bing News",
     "title": "Could You Spend $10,000 at the Mall in 25 Minutes? Someone\u2019s About to Find Out",
     "snippet": "Spending $400 a minute sounds like a dream until you\u2019re on the clock. Here\u2019s how to enter before the Dec. 1 deadline.",
-    "detectedAt": "20 days ago",
+    "detectedAt": "21 days ago",
     "detectedAtEpoch": 1795088340000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2fwww.rd.com%2farticle%2fmrbeast-10k-shopping-spree%2f&c=16413888978159963879&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2fwww.rd.com%2farticle%2fmrbeast-10k-shopping-spree%2f&c=16413888978159963879&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -858,73 +946,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845041",
-    "keywordMatched": "Feastables",
-    "category": "Operational & Financial Intel",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast\u2019s Startup Edge Isn\u2019t Fame. It\u2019s the Business Asset He Built Before Feastables",
-    "snippet": "Creators start with something most founders spend years chasing: an audience that already trusts them. A LinkedIn editor explains how they turn it into a company.",
-    "detectedAt": "15 days ago",
-    "detectedAtEpoch": 1795495317000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmrbeast-s-startup-edge-isn-t-fame-it-s-the-business-asset-he-built-before-feastables%2far-AA2idd3D&c=7877084619985212566&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845042",
-    "keywordMatched": "Feastables",
-    "category": "Operational & Financial Intel",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Audience becomes business power: Feastables made $250 million; media business lost nearly $80 million",
-    "snippet": "MrBeast's journey from YouTube creator to entrepreneur offers six valuable financial lessons. His reported $5 billion Beast Industries valuation reflects years of experimentation, audience building ...",
-    "detectedAt": "2 days ago",
-    "detectedAtEpoch": 1796660400000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2faudience-becomes-business-power-feastables-made-250-million-media-business-lost-nearly-80-million%2far-AA2j417v&c=7555839464609337477&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845043",
-    "keywordMatched": "Feastables",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Feastables Just Turned Holiday Elf Duty into a Chocolate-Fueled MrBeast Challenge",
-    "snippet": "Every December, millions of parents sign up for a nightly performance they never auditioned for. A tiny houseguest arrives, and night after night, someone has to make it do something delightful before ...",
-    "detectedAt": "8 days ago",
-    "detectedAtEpoch": 1796094000000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2ffinance.yahoo.com%2fmedia-advertising%2farticles%2ffeastables-just-turned-holiday-elf-110000159.html&c=5823976445813487725&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845044",
+    "id": "RES-LIVE-1796903824",
     "keywordMatched": "Feastables",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -934,9 +956,9 @@
     "sourceType": "Bing News",
     "title": "100% of cocoa in Feastables' chocolate is Fairtrade certified",
     "snippet": "The global chocolate brand and its founder MrBeast believes ethical sourcing is a critical step in the quest to end child labor in West Africa CHICAGO, April 8, 2025 /PRNewswire/ - Feastables now ...",
-    "detectedAt": "610 days ago",
+    "detectedAt": "611 days ago",
     "detectedAtEpoch": 1744094040000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2f100-of-cocoa-in-feastables-chocolate-is-fairtrade-certified-302423344.html&c=2644623347267575018&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2f100-of-cocoa-in-feastables-chocolate-is-fairtrade-certified-302423344.html&c=2644623347267575018&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -946,19 +968,19 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845045",
+    "id": "RES-LIVE-1796903825",
     "keywordMatched": "Feastables",
-    "category": "Negativity & Defamation",
+    "category": "Operational & Financial Intel",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "How much do Prime and Feastables cost in India?",
-    "snippet": "After months of waiting, Prime (a hydration drink brand co-created by YouTubers JJ \"KSI\" and Logan Paul) and Feastables (a chocolate brand created by YouTuber Jimmy \"MrBeast\"), are finally landing in ...",
-    "detectedAt": "757 days ago",
-    "detectedAtEpoch": 1731366780000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2fwww.sportskeeda.com%2fus%2fstreamers%2fhow-much-prime-feastables-cost-india&c=9519111499461104954&mkt=en-us",
+    "title": "MrBeast\u2019s Startup Edge Isn\u2019t Fame. It\u2019s the Business Asset He Built Before Feastables",
+    "snippet": "Creators start with something most founders spend years chasing: an audience that already trusts them. A LinkedIn editor explains how they turn it into a company.",
+    "detectedAt": "16 days ago",
+    "detectedAtEpoch": 1795495260000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2fwww.inc.com%2fashley-couto%2fmrbeast-startup-fame-business-asset-feastables%2f91441577&c=14928308253892891789&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -968,29 +990,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845046",
-    "keywordMatched": "Feastables",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Food theory: What MrBeast isn't telling you about Feastables",
-    "snippet": "The Food Theorists analyze MrBeast\u2019s blind taste test of his new Feastables chocolate, identifying design flaws and psychological biases\u2014placement, primacy, anchoring and sensory adaptation\u2014that ...",
-    "detectedAt": "8 days ago",
-    "detectedAtEpoch": 1796109957000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2fwww.msn.com%2fen-us%2ffood-and-drink%2fdesserts%2ffood-theory-what-mrbeast-isn-t-telling-you-about-feastables%2fvi-AA2iDCce&c=13573101086753605395&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845047",
+    "id": "RES-LIVE-1796903826",
     "keywordMatched": "Feastables",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1000,9 +1000,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast Wants to IPO MrBeast Burger and Feastables to Let the Little Guy Share in the Upside \u2014 This Alternative Might Be the Perfect Solution",
     "snippet": "Jimmy Donaldson, more prominently known as MrBeast, is a prolific YouTube philanthropist known for giving away millions of dollars. He has over 127 million subscribers, giving him one of the largest ...",
-    "detectedAt": "1428 days ago",
+    "detectedAt": "1429 days ago",
     "detectedAtEpoch": 1673434740000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19addce42e4257a31f8ca71311059c&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fmrbeast-wants-ipo-mrbeast-burger-185902812.html&c=16446112388248647171&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fmrbeast-wants-ipo-mrbeast-burger-185902812.html&c=16446112388248647171&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1012,7 +1012,51 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845048",
+    "id": "RES-LIVE-1796903827",
+    "keywordMatched": "Feastables",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Five Below Drops Limited-Time MrBeast Feastables, and Fans Are Obsessed",
+    "snippet": "If you've been hunting for a snack that's both indulgent and social media-worthy, Five Below just made it way easier. The store is now carrying MrBeast's newest Feastables creation: Hazelnut Cups! If ...",
+    "detectedAt": "484 days ago",
+    "detectedAtEpoch": 1755073500000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2fwww.yahoo.com%2flifestyle%2farticles%2ffive-below-drops-limited-time-152535814.html&c=8885136922787096188&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903828",
+    "keywordMatched": "Feastables",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Feastables Just Turned Holiday Elf Duty into a Chocolate-Fueled MrBeast Challenge",
+    "snippet": "Every December, millions of parents sign up for a nightly performance they never auditioned for. A tiny houseguest arrives, and night after night, someone has to make it do something delightful before ...",
+    "detectedAt": "9 days ago",
+    "detectedAtEpoch": 1796094000000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9372c0f9469e9b225f983a29fba0&url=https%3a%2f%2ffinance.yahoo.com%2fmedia-advertising%2farticles%2ffeastables-just-turned-holiday-elf-110000159.html&c=5823976445813487725&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903829",
     "keywordMatched": "Beast Industries",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1024,7 +1068,7 @@
     "snippet": "Jimmy Donaldson, better known as MrBeast, has transformed his YouTube success into a business empire valued at over $5 billion. With nearly 800 employees and $473 million in 2024 revenue, Beast ...",
     "detectedAt": "13 days ago",
     "detectedAtEpoch": 1795708860000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2fbeast-industries-expansion-mrbeast-diversifies-into-several-sectors-aims-to-thrive-beyond-his-fame%2far-AA2ijA6f&c=12131433594708336513&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2fbeast-industries-expansion-mrbeast-diversifies-into-several-sectors-aims-to-thrive-beyond-his-fame%2far-AA2ijA6f&c=12131433594708336513&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1034,7 +1078,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845050",
+    "id": "RES-LIVE-1796903831",
     "keywordMatched": "Beast Industries",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1044,9 +1088,9 @@
     "sourceType": "Bing News",
     "title": "Bitmine drops $200m into MrBeast as it takes aim at half-billion millennial and Gen Z audience",
     "snippet": "The world's largest Ethereum treasury is betting big on MrBeast. Bitmine Immersion Technologies, led by longtime Wall Street strategist Tom Lee, announced Thursday it is investing a staggering $200 ...",
-    "detectedAt": "328 days ago",
+    "detectedAt": "329 days ago",
     "detectedAtEpoch": 1768462260000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fbitmine-drops-200m-mrbeast-takes-153110151.html&c=2847684308512056128&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fbitmine-drops-200m-mrbeast-takes-153110151.html&c=2847684308512056128&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1056,7 +1100,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845051",
+    "id": "RES-LIVE-1796903832",
     "keywordMatched": "Beast Industries",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1066,9 +1110,9 @@
     "sourceType": "Bing News",
     "title": "Beast Industries Acquires Step, Expanding its Platform to Include Financial Services",
     "snippet": "This strategic acquisition brings innovative fintech capabilities to Beast Industries' growing global platform, combining technology, content, and purpose to redefine financial services for the next ...",
-    "detectedAt": "303 days ago",
+    "detectedAt": "304 days ago",
     "detectedAtEpoch": 1770629400000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fbeast-industries-acquires-step-expanding-173000408.html&c=10969614782946981645&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2fbeast-industries-acquires-step-expanding-173000408.html&c=10969614782946981645&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1078,29 +1122,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845052",
-    "keywordMatched": "Beast Industries",
-    "category": "Operational & Financial Intel",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast\u2019s business empire stretches far beyond viral YouTube videos",
-    "snippet": "Jimmy Donaldson might have made his fortune on YouTube, but the man better known as MrBeast has plans for a much wider financial empire\u2014and he's well on his way to achieving it. Through Beast ...",
-    "detectedAt": "301 days ago",
-    "detectedAtEpoch": 1770775860000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fmrbeast-business-empire-stretches-far-101100425.html&c=7424052537661781299&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845053",
+    "id": "RES-LIVE-1796903833",
     "keywordMatched": "Beast Industries",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1112,7 +1134,7 @@
     "snippet": "Beast Industries, the creator-led entertainment and consumer products company founded by YouTube star Jimmy Donaldson (MrBeast), has acquired Step, a fintech app focused on financial literacy and ...",
     "detectedAt": "303 days ago",
     "detectedAtEpoch": 1770663780000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2fpulse2.com%2fbeast-industries-buys-step-to-add-youth-focused-financial-services%2f&c=6261629900992029343&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2fpulse2.com%2fbeast-industries-buys-step-to-add-youth-focused-financial-services%2f&c=6261629900992029343&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1122,7 +1144,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845054",
+    "id": "RES-LIVE-1796903834",
     "keywordMatched": "Beast Industries",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1132,9 +1154,9 @@
     "sourceType": "Bing News",
     "title": "Bitmine announces $200 million investment in Beast Industries",
     "snippet": "Bitmine Immersion Technologies Inc. (NYSE AMERICAN: BMNR) announced a $200 million equity investment in Beast Industries, the entertainment company founded by YouTube creator Jimmy Donaldson, known as ...",
-    "detectedAt": "328 days ago",
+    "detectedAt": "329 days ago",
     "detectedAtEpoch": 1768450200000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2fwww.streetinsider.com%2fCorporate%2bNews%2fBitmine%2bannounces%2b%2524200%2bmillion%2binvestment%2bin%2bBeast%2bIndustries%2f25852284.html&c=11528733099685541842&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2fwww.streetinsider.com%2fCorporate%2bNews%2fBitmine%2bannounces%2b%2524200%2bmillion%2binvestment%2bin%2bBeast%2bIndustries%2f25852284.html&c=11528733099685541842&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1144,7 +1166,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845055",
+    "id": "RES-LIVE-1796903835",
     "keywordMatched": "Beast Industries",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1152,11 +1174,11 @@
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "MrBeast is taking a new approach to those Tesla giveaways",
-    "snippet": "You're currently following this author! Click to unsubscribe from email alerts. Author of the CMO Insider: Creator Brief newsletter MrBeast is known for extravagant giveaways, spending jaw-dropping ...",
-    "detectedAt": "466 days ago",
-    "detectedAtEpoch": 1756523400000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19adde2a114509a1266d874cc9bb1f&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-beast-industries-new-approach-car-tesla-giveaways-2025-8&c=5081595825126522647&mkt=en-us",
+    "title": "MrBeast has dreams of building the next Disney",
+    "snippet": "You're currently following this author! Click to unsubscribe from email alerts. MrBeast wants to build a Disney for the next generation. The CEO of the YouTuber's company, Beast Industries, has ...",
+    "detectedAt": "609 days ago",
+    "detectedAtEpoch": 1744275360000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-building-next-disney-ceo-pitching-beast-industries-to-investors-2025-4&c=1581285847841572985&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1166,19 +1188,41 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845058",
+    "id": "RES-LIVE-1796903836",
+    "keywordMatched": "Beast Industries",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Bitmine Immersion Technologies To Invest $200M In MrBeast\u2019s Beast Industries",
+    "snippet": "Bitmine Immersion Technologies announced it has agreed to make a $200 million equity investment in Beast Industries, the entertainment and consumer products company founded by YouTube creator Jimmy ...",
+    "detectedAt": "329 days ago",
+    "detectedAtEpoch": 1768406400000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9374989546d98bb44988c19f9936&url=https%3a%2f%2fpulse2.com%2fbitmine-immersion-technologies-to-invest-200m-in-mrbeasts-beast-industries%2f&c=9120539857840087338&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903839",
     "keywordMatched": "Beast Games",
     "category": "Negativity & Defamation",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
-    "source": "The Ringer",
+    "source": "NDTV Sports",
     "sourceType": "Google News",
-    "title": "The Best Video Games of 2026 - The Ringer",
-    "snippet": "The Best Video Games of 2026&nbsp;&nbsp;The Ringer",
-    "detectedAt": "4 hours ago",
-    "detectedAtEpoch": 1796827672000,
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmVQZGVzbE5zRDhyMmJYVHZ6ZXpBVXNydXJQcjBOUHpPTFhMUTNpRGYwR3kybnRzcmtQMnV3dWV0dk4yZm1CTXB6OXdNN0gxRVpvVG4zSFh5c2lwMWh0bWprQTVLY1hVb0UyZmdrVE1vLUJJM19CQ1RTNmNKbWN1a0UxaDJmc2RTYnBzY2EzNUN5NDhQb01WR19QdjJCSWMwRDBlLVJyZVdHQzBlOEdTUXVpWVc?oc=5",
+    "title": "MrBeast Brings $5 Million 'Beast Games\u2019 Showdown To Rome\u2019s Colosseum After 1,500 Years Of Silence - NDTV Sports",
+    "snippet": "MrBeast Brings $5 Million 'Beast Games\u2019 Showdown To Rome\u2019s Colosseum After 1,500 Years Of Silence&nbsp;&nbsp;NDTV Sports",
+    "detectedAt": "2 hours ago",
+    "detectedAtEpoch": 1796895190000,
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSkswdmJjbnV6QU5Hdm9ETXJUYkhNcTdkYUVEbmFjSzZ5UEtnVGJMZy1qUDV6alFUMk14ZVhHMHJReXNOZ3I0cW5zOHo4ejMxQzFlUEFHSS0xN0FISWxyTjlhNGdkTkctWFhxX1ZCT3c3aU5iTkE1RU1VN3J2Y3RqS081TkJHX1FjT1VLaVhaNklLSEIxYXF2NXJ2cWp3ME1SZHlsUHpLTEd4VmtQRmdSZW5zaE42aXlRNHBhcUI1dlFVcWR3Q1cxbWNKTXZScFhFUnNKQUxHbi1rY1U?oc=5",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1188,7 +1232,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845059",
+    "id": "RES-LIVE-1796903840",
+    "keywordMatched": "Beast Games",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Beast Games makes the Roman Colosseum its next arena",
+    "snippet": "MrBeast turns an ancient historical site into his playground.",
+    "detectedAt": "15 hours ago",
+    "detectedAtEpoch": 1796846705000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fcelebrities%2fbeast-games-makes-the-roman-colosseum-its-next-arena%2far-AA2jfiSa&c=2982493867093979532&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903841",
     "keywordMatched": "Beast Games",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1198,9 +1264,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast Ups the Ante With World Champions From 196 Nations in \u2018Beast Games\u2019 Season 3 Trailer | Exclusive",
     "snippet": "MrBeast's games are getting bigger than ever as \"Beast Games\" goes global with a cast full of world champions for Season 3 later this month.",
-    "detectedAt": "6 days ago",
+    "detectedAt": "7 days ago",
     "detectedAtEpoch": 1796257800000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.thewrap.com%2fcreative-content%2ftv-shows%2fmr-beast-games-world-champions-season-3-trailer-prime-video%2f&c=8501435403763951452&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.thewrap.com%2fcreative-content%2ftv-shows%2fmr-beast-games-world-champions-season-3-trailer-prime-video%2f&c=8501435403763951452&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1210,7 +1276,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845060",
+    "id": "RES-LIVE-1796903842",
     "keywordMatched": "Beast Games",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1222,7 +1288,7 @@
     "snippet": "Here\u2019s a look at the top titles arriving on Prime Video this December.",
     "detectedAt": "10 days ago",
     "detectedAtEpoch": 1795957200000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.cnet.com%2fculture%2fentertainment%2fthe-man-with-the-bag-and-beast-games-are-among-the-biggest-titles-on-prime-video-in-december%2f&c=8028107940336497379&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.cnet.com%2fculture%2fentertainment%2fthe-man-with-the-bag-and-beast-games-are-among-the-biggest-titles-on-prime-video-in-december%2f&c=8028107940336497379&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1232,51 +1298,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845061",
-    "keywordMatched": "Beast Games",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Beast Games season 3: $10 million winner returns in new role, full episode release schedule & trailer revealed",
-    "snippet": "Beast Games is bringing back a very familiar face for Season 3, but in a much different capacity! Prime Video [\u2026] ...",
-    "detectedAt": "6 days ago",
-    "detectedAtEpoch": 1796303712000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fcelebrities%2fbeast-games-season-3-10-million-winner-returns-in-new-role-full-episode-release-schedule-trailer-revealed%2far-AA2iOTG4&c=13208607723640615262&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845062",
-    "keywordMatched": "Beast Games",
-    "category": "Operational & Financial Intel",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast\u2019s Beast Games Season 3 Sets Release Date for World Champions",
-    "snippet": "Prime Video has confirmed when MrBeast\u2018s global competition returns. The platform announced the release date and dropped a teaser for Beast Games Season 3, revealing a worldwide format and a massive ...",
-    "detectedAt": "23 days ago",
-    "detectedAtEpoch": 1794772860000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2ftv%2farticles%2fmrbeast-beast-games-season-3-040123617.html&c=2152657544517420125&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845063",
+    "id": "RES-LIVE-1796903843",
     "keywordMatched": "Beast Games",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1286,9 +1308,9 @@
     "sourceType": "Bing News",
     "title": "BEAST GAMES: WORLD CHAMPIONS Trailer Released Ahead of Season Three Premiere on Prime Video",
     "snippet": "competitors from 196 nations compete for a $5,000,000 grand prize in a season that will premiere on Prime Video in more than 240 countries and territories.",
-    "detectedAt": "6 days ago",
+    "detectedAt": "7 days ago",
     "detectedAtEpoch": 1796290560000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.broadwayworld.com%2fbwwtv%2farticle%2fBEAST-GAMES-WORLD-CHAMPIONS-Trailer-Released-Ahead-of-Season-Three-Premiere-on-Prime-Video-20261203&c=10663123846548200090&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.broadwayworld.com%2fbwwtv%2farticle%2fBEAST-GAMES-WORLD-CHAMPIONS-Trailer-Released-Ahead-of-Season-Three-Premiere-on-Prime-Video-20261203&c=10663123846548200090&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1298,7 +1320,73 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845064",
+    "id": "RES-LIVE-1796903844",
+    "keywordMatched": "Beast Games",
+    "category": "Operational & Financial Intel",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast\u2019s Beast Games Season 3 Sets Release Date for World Champions",
+    "snippet": "Prime Video has confirmed when MrBeast\u2018s global competition returns. The platform announced the release date and dropped a teaser for Beast Games Season 3, revealing a worldwide format and a massive ...",
+    "detectedAt": "24 days ago",
+    "detectedAtEpoch": 1794772860000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2ftv%2farticles%2fmrbeast-beast-games-season-3-040123617.html&c=2152657544517420125&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903845",
+    "keywordMatched": "Beast Games",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "After 1,500 years, Rome\u2019s Colosseum hosts games again. This time, MrBeast is in charge",
+    "snippet": "Titled Beast Games: World Champions, the third season will premiere on Prime Video on 16 December.",
+    "detectedAt": "9 hours ago",
+    "detectedAtEpoch": 1796867916000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fafter-1500-years-rome-s-colosseum-hosts-games-again-this-time-mrbeast-is-in-charge%2far-AA2jg9m9&c=3426703434290251108&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903846",
+    "keywordMatched": "Beast Games",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "Returning: Beast Games",
+    "snippet": "A third season of Beast Games premieres next week on Prime Video. The trailer for Beast Games: World Champions touts alliances that cross borders, game-changing twists leading to shocking betrayals, ...",
+    "detectedAt": "2 days ago",
+    "detectedAtEpoch": 1796659200000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2ftvtonight.com.au%2f2026%2f12%2freturning-beast-games-2.html&c=605057166393997225&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903847",
     "keywordMatched": "Beast Games",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1308,9 +1396,9 @@
     "sourceType": "Bing News",
     "title": "BEAST GAMES: WORLD CHAMPIONS Season Three Set to Premiere on Prime Video in December",
     "snippet": "Prime Video announced the Season Three premiere date and teaser for the record-breaking competition series, Beast Games. Hosted and co-created by Jimmy Donaldson aka MrBeast, Beast Games: World ...",
-    "detectedAt": "23 days ago",
+    "detectedAt": "24 days ago",
     "detectedAtEpoch": 1794808080000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.broadwayworld.com%2fbwwtv%2farticle%2fBEAST-GAMES-WORLD-CHAMPIONS-Season-Three-Set-to-Premiere-on-Prime-Video-in-December-20261116&c=11813191016907819776&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93751a06413ea3b3cb7d5d68fc08&url=https%3a%2f%2fwww.broadwayworld.com%2fbwwtv%2farticle%2fBEAST-GAMES-WORLD-CHAMPIONS-Season-Three-Set-to-Premiere-on-Prime-Video-in-December-20261116&c=11813191016907819776&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1320,73 +1408,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845065",
-    "keywordMatched": "Beast Games",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Beast Games' Monika Ronk & Jim Bent are engaged after falling in love on MrBeast's game show",
-    "snippet": "Monika Ronk and Jim Bent, a couple who met while competing on season two of MrBeast\u2018s game show Beast Games, [\u2026] ...",
-    "detectedAt": "8 days ago",
-    "detectedAtEpoch": 1796074597000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fcelebrities%2fbeast-games-monika-ronk-jim-bent-are-engaged-after-falling-in-love-on-mrbeast-s-game-show%2far-AA2iAFg1&c=5475980684553016854&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845066",
-    "keywordMatched": "Beast Games",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "The Record-Breaking \u2018Beast Games\u2019 Reality Series Is a Lot Darker Than You Think",
-    "snippet": "Collier Jennings is an entertainment journalist with extensive experience. Collier, or \"CJ\" to his friends and family, is a dedicated fan of genre films - particularly science fiction, fantasy, and ...",
-    "detectedAt": "661 days ago",
-    "detectedAtEpoch": 1739667000000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade12d53486b948c7d27bb19c445&url=https%3a%2f%2fcollider.com%2fbeast-games-controversies-explained%2f&c=3759655613665511613&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845068",
-    "keywordMatched": "Beast Games",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "MrBeast Ups the Ante With World Champions From 196 Nations in \u2018Beast Games\u2019 Season 3 Trailer | Exclusive",
-    "snippet": "MrBeast's games are getting bigger than ever as \"Beast Games\" goes global with a cast full of world champions for Season 3 later this month.",
-    "detectedAt": "6 days ago",
-    "detectedAtEpoch": 1796257800000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade24d6a4a7687aedda475db9e7f&url=https%3a%2f%2fwww.thewrap.com%2fcreative-content%2ftv-shows%2fmr-beast-games-world-champions-season-3-trailer-prime-video%2f&c=8501435403763951452&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845069",
+    "id": "RES-LIVE-1796903850",
     "keywordMatched": "Beast Games",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1398,7 +1420,7 @@
     "snippet": "The first two episodes of Beast Games are streaming on Prime Video. Jimmy \u201cMrBeast\u201d Donaldson didn\u2019t become the biggest YouTuber in the world because of charisma, cleverness, or creativity. The new ...",
     "detectedAt": "720 days ago",
     "detectedAtEpoch": 1734622140000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade24d6a4a7687aedda475db9e7f&url=https%3a%2f%2fwww.ign.com%2farticles%2fbeast-games-review-mr-beast-prime-video&c=1025891425720973650&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93769e1a4ece88cad4e28e2fba5c&url=https%3a%2f%2fwww.ign.com%2farticles%2fbeast-games-review-mr-beast-prime-video&c=1025891425720973650&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1408,29 +1430,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845070",
-    "keywordMatched": "Beast Games",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "\u2018A Fyre Fest Feeling\u2019: Inside the \u2018Chaos\u2019 of MrBeast\u2019s New Reality Show",
-    "snippet": "Jimmy Donaldson, known as MrBeast on YouTube, is expanding his empire into reality television with Amazon. A creator and star of the largest channel on YouTube, with more than 310 million subscribers, ...",
-    "detectedAt": "814 days ago",
-    "detectedAtEpoch": 1726502460000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade24d6a4a7687aedda475db9e7f&url=https%3a%2f%2fwww.rollingstone.com%2fculture%2fculture-features%2fmrbeast-beast-games-reality-tv-show-controversy-1235103504%2f&c=15918973420124781902&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845072",
+    "id": "RES-LIVE-1796903851",
     "keywordMatched": "Beast Games",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1440,9 +1440,9 @@
     "sourceType": "Bing News",
     "title": "\u2018Beast Games\u2019 Is the Biggest Competition Show Ever. Crew Claims Behind the Scenes Was Chaos",
     "snippet": "The show was supposed to take MrBeast\u2019s YouTube strategy to its biggest extreme yet, but those on the ground say the reality was anything but smooth Amanda Rose, a competitor in Las Vegas, appeared in ...",
-    "detectedAt": "713 days ago",
+    "detectedAt": "714 days ago",
     "detectedAtEpoch": 1735207380000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade24d6a4a7687aedda475db9e7f&url=https%3a%2f%2fwww.rollingstone.com%2fculture%2fculture-features%2fmrbeast-beast-games-amazon-chaos-1235217834%2f&c=13729782490975503498&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93769e1a4ece88cad4e28e2fba5c&url=https%3a%2f%2fwww.rollingstone.com%2fculture%2fculture-features%2fmrbeast-beast-games-amazon-chaos-1235217834%2f&c=13729782490975503498&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1452,7 +1452,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845073",
+    "id": "RES-LIVE-1796903852",
     "keywordMatched": "Beast Philanthropy",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1462,9 +1462,9 @@
     "sourceType": "Bing News",
     "title": "How Beast Philanthropy Is Making Kindness Go Viral",
     "snippet": "What happens when cinematic storytelling meets philanthropy \u2014 and strips away every trick that makes traditional filmmaking sensational? For the creative team at Beast Philanthropy, the answer is ...",
-    "detectedAt": "498 days ago",
+    "detectedAt": "499 days ago",
     "detectedAtEpoch": 1753774920000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade3fe574fdc9d60ef03a030144d&url=https%3a%2f%2fwww.forbes.com%2fsites%2fafdhelaziz%2f2025%2f07%2f29%2fhow-dan-mace-is-making-kindness-go-viralinside-beast-philanthropys-storytelling-superpower%2f&c=14107471489690881537&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93779c2346799a09617367ae6ad0&url=https%3a%2f%2fwww.forbes.com%2fsites%2fafdhelaziz%2f2025%2f07%2f29%2fhow-dan-mace-is-making-kindness-go-viralinside-beast-philanthropys-storytelling-superpower%2f&c=14107471489690881537&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1474,7 +1474,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845074",
+    "id": "RES-LIVE-1796903853",
     "keywordMatched": "Beast Philanthropy",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1484,9 +1484,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast and the Rockefeller Foundation are teaming up to spark youth philanthropy",
     "snippet": "NEW YORK \u2013 One of the most storied American philanthropies is teaming up with the internet's biggest creator to instill young people with a concern for what they call the world's \u201cmost vulnerable\u201d ...",
-    "detectedAt": "380 days ago",
+    "detectedAt": "381 days ago",
     "detectedAtEpoch": 1763957940000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade3fe574fdc9d60ef03a030144d&url=https%3a%2f%2fwww.ksat.com%2fbusiness%2f2025%2f11%2f24%2fmrbeast-and-the-rockefeller-foundation-are-teaming-up-to-spark-youth-philanthropy%2f&c=14687793044795474086&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93779c2346799a09617367ae6ad0&url=https%3a%2f%2fwww.ksat.com%2fbusiness%2f2025%2f11%2f24%2fmrbeast-and-the-rockefeller-foundation-are-teaming-up-to-spark-youth-philanthropy%2f&c=14687793044795474086&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1496,7 +1496,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845075",
+    "id": "RES-LIVE-1796903854",
     "keywordMatched": "Beast Philanthropy",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1508,7 +1508,7 @@
     "snippet": "GREENVILLE, N.C. and NEW YORK , Sept. 17, 2026 /PRNewswire/ -- Ahead of the United Nations General Assembly (UNGA), Beast Philanthropy and The Rockefeller Foundation announced in a short form video ...",
     "detectedAt": "83 days ago",
     "detectedAtEpoch": 1789649460000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade3fe574fdc9d60ef03a030144d&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fbeast-philanthropy-rockefeller-foundation-partner-195000491.html&c=7117311030476146810&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93779c2346799a09617367ae6ad0&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fbeast-philanthropy-rockefeller-foundation-partner-195000491.html&c=7117311030476146810&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1518,7 +1518,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845076",
+    "id": "RES-LIVE-1796903855",
     "keywordMatched": "Beast Philanthropy",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1528,9 +1528,9 @@
     "sourceType": "Bing News",
     "title": "South Florida's Little Smiles Partners with MrBeast's Beast Philanthropy to Create Unforgettable Experiences for Children",
     "snippet": "PALM BEACH GARDENS, Fla., July 28, 2026 /PRNewswire/ -- Every child deserves the chance to simply be a kid, especially during life's most difficult moments. This summer, that belief connected South ...",
-    "detectedAt": "134 days ago",
+    "detectedAt": "135 days ago",
     "detectedAtEpoch": 1785207600000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade3fe574fdc9d60ef03a030144d&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fsouth-floridas-little-smiles-partners-100000100.html&c=6573612756358476191&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93779c2346799a09617367ae6ad0&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fsouth-floridas-little-smiles-partners-100000100.html&c=6573612756358476191&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1540,7 +1540,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845077",
+    "id": "RES-LIVE-1796903856",
     "keywordMatched": "Beast Philanthropy",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1550,9 +1550,9 @@
     "sourceType": "Bing News",
     "title": "Meet the charity power broker running MrBeast's philanthropy behind the scenes",
     "snippet": "You're currently following this author! Click to unsubscribe from email alerts. Author of the CMO Insider: Creator Brief newsletter A high-profile figure with deep experience in the charity world is ...",
-    "detectedAt": "19 days ago",
+    "detectedAt": "20 days ago",
     "detectedAtEpoch": 1795148400000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade3fe574fdc9d60ef03a030144d&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-philanthropy-jimmy-donaldson-craig-kielburger-2026-11&c=9302996429706996280&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93779c2346799a09617367ae6ad0&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-philanthropy-jimmy-donaldson-craig-kielburger-2026-11&c=9302996429706996280&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1562,7 +1562,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845078",
+    "id": "RES-LIVE-1796903857",
     "keywordMatched": "Beast Philanthropy",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1572,9 +1572,9 @@
     "sourceType": "Bing News",
     "title": "Beast Philanthropy and Rockefeller Foundation Partner on Nutritious, Sustainable School Meals in Ghana and Kenya",
     "snippet": "The philanthropies will support school meals in Ghana's Eastern Region and Kenya's Bomet County to improve nutrition, learning, attendance, and help keep children out of child labor. School meals have ...",
-    "detectedAt": "83 days ago",
+    "detectedAt": "84 days ago",
     "detectedAtEpoch": 1789624260000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade3fe574fdc9d60ef03a030144d&url=https%3a%2f%2fwww.morningstar.com%2fnews%2fpr-newswire%2f20260917dc51029%2fbeast-philanthropy-and-rockefeller-foundation-partner-on-nutritious-sustainable-school-meals-in-ghana-and-kenya&c=16021656550640856461&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a93779c2346799a09617367ae6ad0&url=https%3a%2f%2fwww.morningstar.com%2fnews%2fpr-newswire%2f20260917dc51029%2fbeast-philanthropy-and-rockefeller-foundation-partner-on-nutritious-sustainable-school-meals-in-ghana-and-kenya&c=16021656550640856461&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1584,7 +1584,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845079",
+    "id": "RES-LIVE-1796903858",
     "keywordMatched": "MrBeast Burger",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1596,7 +1596,7 @@
     "snippet": "MrBeast, a.k.a. Jimmy Donaldson, got a grilling as the YouTuber finally had his day in court over his embattled burger business.",
     "detectedAt": "7 days ago",
     "detectedAtEpoch": 1796223420000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1606,29 +1606,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845080",
-    "keywordMatched": "MrBeast Burger",
-    "category": "Negativity & Defamation",
-    "severity": "Low",
-    "riskScore": 28,
-    "confidence": 70,
-    "source": "Bing News",
-    "sourceType": "Bing News",
-    "title": "Food theory: MrBeast Burger is not what you think",
-    "snippet": "MatPat investigates MrBeast Burger's rapid launch and explains how Jimmy Donaldson used ghost kitchens and delivery apps to open 300 virtual locations on day one. He traces partnerships with existing ...",
-    "detectedAt": "10 hours ago",
-    "detectedAtEpoch": 1796807125000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffood-theory-mrbeast-burger-is-not-what-you-think%2fvi-AA2jcSVq&c=12198123469212461567&mkt=en-us",
-    "status": "New",
-    "assignee": "Unassigned",
-    "tags": [
-      "auto-scan"
-    ],
-    "notes": [],
-    "isDemo": false
-  },
-  {
-    "id": "RES-LIVE-1796845081",
+    "id": "RES-LIVE-1796903859",
     "keywordMatched": "MrBeast Burger",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1640,7 +1618,7 @@
     "snippet": "MrBeast\u2019s hunger to dominate the fast food market and become a multibillion-dollar food \u201cgod\u201d led him to sabotage his own hamburger joint with an ill-conceived legal attempt to get ...",
     "detectedAt": "5 days ago",
     "detectedAtEpoch": 1796389680000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fmrbeast-grilled-witness-stand-over-210830217.html&c=15839198053961333524&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fmrbeast-grilled-witness-stand-over-210830217.html&c=15839198053961333524&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1650,7 +1628,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845082",
+    "id": "RES-LIVE-1796903860",
+    "keywordMatched": "MrBeast Burger",
+    "category": "Operational & Financial Intel",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast's raw chicken burger scandal resurfaces in court as former business partner challenges his reputation damage claims",
+    "snippet": "MrBeast has taken his former business partner to court over the problems surrounding MrBeast Burger, saying poor food quality damaged the trust people had in his name. The YouTube star testified in ...",
+    "detectedAt": "7 days ago",
+    "detectedAtEpoch": 1796292000000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fworld%2fus-streamers%2fmrbeasts-raw-chicken-burger-scandal-resurfaces-in-court-as-former-business-partner-challenges-his-reputation-damage-claims%2farticleshow%2f136431257.cms&c=5136299784281142837&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903861",
     "keywordMatched": "MrBeast Burger",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1662,7 +1662,7 @@
     "snippet": "MrBeast faced tough questions in a Manhattan court over the collapse of MrBeast Burger and his legal dispute with Virtual Dining Concepts. Lawyers accused him of trying to sabotage the partnership to ...",
     "detectedAt": "5 days ago",
     "detectedAtEpoch": 1796400000000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2fmrbeast-burger-courtroom-dispute-vdc-alleges-donaldson-sought-brand-control-seeks-225-million%2far-AA2iTrDI&c=2162723406539031203&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fworld%2fmrbeast-burger-courtroom-dispute-vdc-alleges-donaldson-sought-brand-control-seeks-225-million%2far-AA2iTrDI&c=2162723406539031203&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1672,19 +1672,19 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845083",
+    "id": "RES-LIVE-1796903862",
     "keywordMatched": "MrBeast Burger",
-    "category": "Operational & Financial Intel",
+    "category": "Negativity & Defamation",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "MrBeast's raw chicken burger scandal resurfaces in court as former business partner challenges his reputation damage claims",
-    "snippet": "MrBeast has taken his former business partner to court over the problems surrounding MrBeast Burger, saying poor food quality damaged the trust people had in his name. The YouTube star testified in ...",
-    "detectedAt": "6 days ago",
-    "detectedAtEpoch": 1796292000000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fworld%2fus-streamers%2fmrbeasts-raw-chicken-burger-scandal-resurfaces-in-court-as-former-business-partner-challenges-his-reputation-damage-claims%2farticleshow%2f136431257.cms&c=5136299784281142837&mkt=en-us",
+    "title": "Food theory: MrBeast Burger is not what you think",
+    "snippet": "MatPat investigates MrBeast Burger's rapid launch and explains how Jimmy Donaldson used ghost kitchens and delivery apps to open 300 virtual locations on day one. He traces partnerships with existing ...",
+    "detectedAt": "1 day ago",
+    "detectedAtEpoch": 1796807125000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffood-theory-mrbeast-burger-is-not-what-you-think%2fvi-AA2jcSVq&c=12198123469212461567&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1694,7 +1694,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845084",
+    "id": "RES-LIVE-1796903863",
     "keywordMatched": "MrBeast Burger",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1704,9 +1704,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast testifies in New York trial over \u2018disgusting\u2019 burger venture",
     "snippet": "The North Carolina-based YouTuber claims ghost kitchen company Virtual Dining Concepts damaged his reputation by failing to address quality concerns about the food.",
-    "detectedAt": "7 days ago",
+    "detectedAt": "8 days ago",
     "detectedAtEpoch": 1796195220000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.courthousenews.com%2fmrbeast-testifies-in-new-york-trial-over-disgusting-burger-venture%2f&c=17882416378403970300&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.courthousenews.com%2fmrbeast-testifies-in-new-york-trial-over-disgusting-burger-venture%2f&c=17882416378403970300&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1716,7 +1716,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845085",
+    "id": "RES-LIVE-1796903864",
     "keywordMatched": "MrBeast Burger",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1728,7 +1728,7 @@
     "snippet": "Add Yahoo as a preferred source to see more of our stories on Google. A judge urged MrBeast and his burger business partner to settle their legal dispute to avoid a costly trial. YouTuber Jimmy ...",
     "detectedAt": "314 days ago",
     "detectedAtEpoch": 1769699280000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fjudge-urges-mrbeast-avoid-trial-230839999.html&c=11137040368481233269&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fcelebrity%2farticles%2fjudge-urges-mrbeast-avoid-trial-230839999.html&c=11137040368481233269&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1738,7 +1738,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845086",
+    "id": "RES-LIVE-1796903865",
     "keywordMatched": "MrBeast Burger",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1748,9 +1748,9 @@
     "sourceType": "Bing News",
     "title": "MrBeast Burger: MrBeast testifies over food complaints; partner seeks $100 million",
     "snippet": "MrBeast has testified in his legal battle with Virtual Dining Concepts over MrBeast Burger\u2019s food quality. He says customer complaints, especially a viral picture of a raw chicken sandwich, damaged ...",
-    "detectedAt": "6 days ago",
+    "detectedAt": "7 days ago",
     "detectedAtEpoch": 1796292000000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade6578841ac9f12a017f0b47ade&url=https%3a%2f%2fwww.inkl.com%2fnews%2fmrbeast-burger-mrbeast-testifies-over-food-complaints-partner-seeks-100-million&c=2295683443448868879&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937926244607af5b0e87d03e16b4&url=https%3a%2f%2fwww.inkl.com%2fnews%2fmrbeast-burger-mrbeast-testifies-over-food-complaints-partner-seeks-100-million&c=2295683443448868879&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1760,7 +1760,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845087",
+    "id": "RES-LIVE-1796903866",
     "keywordMatched": "MrBeast Burger",
     "category": "Operational & Financial Intel",
     "severity": "Low",
@@ -1772,7 +1772,7 @@
     "snippet": "MrBeast, a.k.a. Jimmy Donaldson, got a grilling as the YouTuber finally had his day in court over his embattled burger business.",
     "detectedAt": "7 days ago",
     "detectedAtEpoch": 1796223420000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade7465c4a3bbe7e4b3917f9e0c2&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937ad44a4bab8b58c6241dd02a6c&url=https%3a%2f%2fwww.businessinsider.com%2fmrbeast-trial-damaged-mrbeast-burger-virtuald-dining-2026-12&c=256603306393170631&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1782,19 +1782,19 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845089",
+    "id": "RES-LIVE-1796903868",
     "keywordMatched": "MrBeast Productions",
-    "category": "Negativity & Defamation",
+    "category": "Operational & Financial Intel",
     "severity": "Low",
     "riskScore": 28,
     "confidence": 70,
     "source": "Bing News",
     "sourceType": "Bing News",
-    "title": "MrBeast\u2019s $500,000 challenges reveal a startling pattern as analysis finds 4.7 people confined daily over five years",
-    "snippet": "MrBeast has built a YouTube empire around extraordinary challenges, huge cash prizes and situations that test how far people will go to win.",
-    "detectedAt": "1 day ago",
-    "detectedAtEpoch": 1796746080000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fworld%2fus-streamers%2fmrbeasts-500000-challenges-reveal-a-startling-pattern-as-analysis-finds-4-7-people-confined-daily-over-five-years%2farticleshow%2f136576209.cms&c=8895932281386027566&mkt=en-us",
+    "title": "MrBeast defies 1,500 years of history: he turns Rome's Colosseum into the setting for his most ambitious competition",
+    "snippet": "The content creator will bring the third season of \"Beast Games\" to the iconic Italian monument ...",
+    "detectedAt": "8 hours ago",
+    "detectedAtEpoch": 1796873940000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.marca.com%2fen%2flifestyle%2fworld-news%2f2026%2f12%2f10%2fmrbeast-defies-1-500-years-of-history-he-turns-rome-s-colosseum-into-the-setting-for-his-most-ambitious-competition.html&c=5607942971320830364&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1804,7 +1804,7 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845090",
+    "id": "RES-LIVE-1796903869",
     "keywordMatched": "MrBeast Productions",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1816,7 +1816,7 @@
     "snippet": "A new analysis of MrBeast\u2019s YouTube videos has found that the creator confined an average of 4.7 people per day over the past five years. The findings highlight how frequently Jimmy Donaldson uses ...",
     "detectedAt": "1 day ago",
     "detectedAtEpoch": 1796745660000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fwww.inkl.com%2fnews%2fconfinement-challenges-mrbeast-videos-confined-4-7-people-daily-analysis-spans-five-years&c=12392146030841385849&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.inkl.com%2fnews%2fconfinement-challenges-mrbeast-videos-confined-4-7-people-daily-analysis-spans-five-years&c=12392146030841385849&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
@@ -1826,7 +1826,29 @@
     "isDemo": false
   },
   {
-    "id": "RES-LIVE-1796845095",
+    "id": "RES-LIVE-1796903871",
+    "keywordMatched": "MrBeast Productions",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast\u2019s YouTube Challenges Have Added Up to More Than 23 Years of Contestant Captivity, New Analysis Finds",
+    "snippet": "A YouTuber who analyzed MrBeast\u2019s challenges calculated 8,450 \u201ccaptivity days,\u201d equivalent to more than 23 years when each person\u2019s time is added together. Cameron, a New Zealand creator who ...",
+    "detectedAt": "12 hours ago",
+    "detectedAtEpoch": 1796857200000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2ftv%2farticles%2fmrbeast-youtube-challenges-added-more-070018755.html&c=5346197853641310404&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903872",
     "keywordMatched": "MrBeast Productions",
     "category": "Negativity & Defamation",
     "severity": "Low",
@@ -1836,9 +1858,31 @@
     "sourceType": "Bing News",
     "title": "MrBeast\u2019s BeastLabs Rivals Hollywood \u2018Production\u2019 Quality, Fans Say",
     "snippet": "Add Yahoo as a preferred source to see more of our stories on Google. Produced in partnership with top animation studios, MrBeastLabs is the next major step in MrBeast's expansion beyond YouTube, ...",
-    "detectedAt": "408 days ago",
+    "detectedAt": "409 days ago",
     "detectedAtEpoch": 1761534300000,
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ade871694d77ba5474d4da400ad6&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2ftv%2farticles%2fmrbeast-beastlabs-rivals-hollywood-production-100510108.html&c=6240502556089505689&mkt=en-us",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2ftv%2farticles%2fmrbeast-beastlabs-rivals-hollywood-production-100510108.html&c=6240502556089505689&mkt=en-us",
+    "status": "New",
+    "assignee": "Unassigned",
+    "tags": [
+      "auto-scan"
+    ],
+    "notes": [],
+    "isDemo": false
+  },
+  {
+    "id": "RES-LIVE-1796903874",
+    "keywordMatched": "MrBeast Productions",
+    "category": "Negativity & Defamation",
+    "severity": "Low",
+    "riskScore": 28,
+    "confidence": 70,
+    "source": "Bing News",
+    "sourceType": "Bing News",
+    "title": "MrBeast becomes first production to film at Dark Horse Stages\u2019 new space",
+    "snippet": "WILMINGTON, NC (WWAY) \u2014 YouTube star MrBeast is the first major production to utilize Dark Horse Stages\u2019 newly opened Stages 3 and 4, the studio announced Friday. The expansion adds more than 40,000 ...",
+    "detectedAt": "671 days ago",
+    "detectedAtEpoch": 1738913580000,
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a937b0421490d82fc66075ac395cb&url=https%3a%2f%2fwww.wwaytv3.com%2fmrbeast-becomes-first-production-to-film-at-dark-horse-stages-new-production-space%2f&c=18012539269790256665&mkt=en-us",
     "status": "New",
     "assignee": "Unassigned",
     "tags": [
